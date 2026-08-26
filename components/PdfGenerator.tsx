@@ -8,7 +8,7 @@ export default function PdfGenerator() {
 
     // Encabezado
     doc.setFontSize(18);
-    doc.text('SERVICLIMAS / ECOCLIMA SV', 14, 20);
+    doc.text('COOL & COMFORT SV', 14, 20);
     doc.setFontSize(10);
     doc.text('Cotización de Equipo e Instalación Profesional', 14, 28);
     doc.text(`Fecha: ${new Date().toLocaleDateString()}`, 14, 34);
@@ -31,7 +31,7 @@ export default function PdfGenerator() {
     doc.text('Validez de la oferta: 15 días. Contacto: +503 7000-0000', 14, 110);
 
     // Guardar
-    doc.save('Cotizacion_ServiClimas.pdf');
+    doc.save('Cotizacion_Cool_and_Comfort.pdf');
   };
 
   return (

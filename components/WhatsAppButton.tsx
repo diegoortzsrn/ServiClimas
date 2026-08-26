@@ -3,14 +3,14 @@
 export default function WhatsAppButton() {
   // Reemplaza por tu número 
   const phoneNumber = '79106927'; 
-  const message = encodeURIComponent('Hola ServiClimas, me gustaría solicitar información y cotización de un aire acondicionado.');
+  const message = encodeURIComponent('Hola Cool and Comfort, me gustaría solicitar información y cotización de un aire acondicionado.');
 
   return (
     <a
       href={`https://wa.me/${phoneNumber}?text=${message}`}
       target="_blank"
       rel="noopener noreferrer"
-      className="fixed bottom-6 right-6 z-50 bg-emerald-500 hover:bg-emerald-600 text-white p-4 rounded-full shadow-2xl transition-all duration-300 hover:scale-110 flex items-center justify-center group border border-emerald-400/40"
+      className="fixed bottom-6 right-6 z-50 bg-emerald-600 hover:bg-emerald-500 text-white p-4 rounded-full shadow-2xl transition-all duration-300 hover:scale-110 flex items-center justify-center group border border-emerald-400/40"
       aria-label="Contactar por WhatsApp"
     >
       {/* Etiqueta flotante al pasar el cursor */}

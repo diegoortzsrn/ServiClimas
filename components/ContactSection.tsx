@@ -21,8 +21,8 @@ export default function ContactSection() {
 
       <div className="grid md:grid-cols-3 gap-6">
         {/* Tarjeta 1: Cobertura geográfica */}
-        <div className="bg-slate-900/60 border border-slate-800 rounded-2xl p-6 space-y-4">
-          <div className="w-10 h-10 rounded-xl bg-blue-500/10 text-blue-400 flex items-center justify-center text-xl font-bold">
+        <div className="bg-slate-900/80 border border-slate-800 rounded-2xl p-6 space-y-4">
+          <div className="w-10 h-10 rounded-xl bg-sky-500/10 text-sky-400 flex items-center justify-center text-xl font-bold">
             📍
           </div>
           <h3 className="text-xl font-bold text-white">Zona de Cobertura</h3>
@@ -30,21 +30,21 @@ export default function ContactSection() {
             Prestamos servicio de venta, instalación y mantenimiento técnico garantizado en todo El Salvador.
           </p>
           <div className="pt-2 flex flex-wrap gap-2">
-            <span className="text-xs bg-slate-800 text-slate-300 px-3 py-1 rounded-full border border-slate-700">
+            <span className="text-xs bg-[#0B1120] text-slate-300 px-3 py-1 rounded-full border border-slate-800">
               Zona Occidental
             </span>
-            <span className="text-xs bg-slate-800 text-slate-300 px-3 py-1 rounded-full border border-slate-700">
+            <span className="text-xs bg-[#0B1120] text-slate-300 px-3 py-1 rounded-full border border-slate-800">
               San Salvador
             </span>
-            <span className="text-xs bg-slate-800 text-slate-300 px-3 py-1 rounded-full border border-slate-700">
+            <span className="text-xs bg-[#0B1120] text-slate-300 px-3 py-1 rounded-full border border-slate-800">
               Ahuachapán
             </span>
           </div>
         </div>
 
         {/* Tarjeta 2: Horarios de atención */}
-        <div className="bg-slate-900/60 border border-slate-800 rounded-2xl p-6 space-y-4">
-          <div className="w-10 h-10 rounded-xl bg-blue-500/10 text-blue-400 flex items-center justify-center text-xl font-bold">
+        <div className="bg-slate-900/80 border border-slate-800 rounded-2xl p-6 space-y-4">
+          <div className="w-10 h-10 rounded-xl bg-sky-500/10 text-sky-400 flex items-center justify-center text-xl font-bold">
             ⏰
           </div>
           <h3 className="text-xl font-bold text-white">Horario de Atención</h3>
@@ -65,7 +65,7 @@ export default function ContactSection() {
         </div>
 
         {/* Tarjeta 3: Contacto Directo */}
-        <div className="bg-slate-900/60 border border-slate-800 rounded-2xl p-6 space-y-4 flex flex-col justify-between">
+        <div className="bg-slate-900/80 border border-slate-800 rounded-2xl p-6 space-y-4 flex flex-col justify-between">
           <div>
             <div className="w-10 h-10 rounded-xl bg-emerald-500/10 text-emerald-400 flex items-center justify-center text-xl font-bold">
               💬
@@ -79,11 +79,11 @@ export default function ContactSection() {
           <div className="space-y-2 pt-4">
             <a
               href={`https://wa.me/${phoneNumber}?text=${encodeURIComponent(
-                'Hola ServiClimas, necesito información sobre venta e instalación de aires acondicionados.'
+                'Hola Cool and Comfort, necesito información sobre venta e instalación de aires acondicionados.'
               )}`}
               target="_blank"
               rel="noreferrer"
-              className="w-full block text-center bg-emerald-600 hover:bg-emerald-500 text-white font-semibold py-2.5 rounded-xl transition-all text-sm shadow-md"
+              className="w-full block text-center bg-emerald-600 hover:bg-emerald-500 text-white font-bold py-2.5 rounded-xl transition-all text-sm shadow-md shadow-emerald-600/20"
             >
               Iniciar Chat de WhatsApp
             </a>
