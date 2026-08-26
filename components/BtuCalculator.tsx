@@ -36,9 +36,8 @@ export default function BtuCalculator() {
         <div className="text-center space-y-2">
           <span className="text-blue-400 font-semibold text-sm uppercase tracking-wider">Herramienta Interactiva</span>
           <h2 className="text-3xl font-extrabold md:text-4xl">¿De cuántos BTU necesitas tu Aire Acondicionado?</h2>
-          <div className="text-slate-400">Calcula la capacidad exacta recomendada para tu espacio e instalación.</div>
+          <div className="text-slate-300 text-xl">Calcula la capacidad exacta recomendada para tu espacio e instalación.</div>
         </div>
-
         <div className="space-y-6 bg-slate-800/50 p-6 rounded-2xl border border-slate-700/50">
           <div>
             <div className="flex justify-between items-center mb-2">

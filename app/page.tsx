@@ -7,6 +7,7 @@ import BtuCalculator from '@/components/BtuCalculator';
 import InteractiveQuote from "@/components/InteractiveQuote";
 import ContactSection from '@/components/ContactSection';
 import PdfGenerator from "@/components/PdfGenerator";
+import AboutUs from "@/components/AboutUs";
 import Footer from '@/components/Footer';
 
 export default function Home() {
@@ -116,6 +117,7 @@ export default function Home() {
           <span className="text-transparent bg-clip-text bg-gradient-to-r from-blue-400 to-indigo-400">
             Aires Acondicionados
           </span>
+          <section><AboutUs /></section>
         </h1>
         <p className="text-slate-400 max-w-2xl mx-auto text-base md:text-lg">
           Calcula la capacidad exacta que necesitas para tu espacio, elige entre nuestras marcas aliadas y cotiza tu instalación al instante.
