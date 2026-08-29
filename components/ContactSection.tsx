@@ -4,7 +4,7 @@ import { useState } from 'react';
 
 export default function ContactSection() {
   const [copied, setCopied] = useState(false);
-  const phoneNumber = '50300000000'; // Sustituye con tu número real de WhatsApp
+  const phoneNumber = '50379106927'; // Sustituye con tu número real de WhatsApp
 
   const handleCopyPhone = () => {
     navigator.clipboard.writeText('+503 7000-0000'); // Pon tu número formateado aquí
